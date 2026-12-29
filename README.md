@@ -1,113 +1,53 @@
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/header-dark.svg">
-    <source media="(prefers-color-scheme: light)" srcset="assets/header-light.svg">
-    <img alt="enoch@prod — backend + AI engineer. Active (running) since 2021. Go, Python, TypeScript. Docker, Kubernetes, Cloud Run. Accepts agency subcontracts, backend-heavy." src="assets/header-light.svg" width="880">
-  </picture>
-</p>
+<a href="https://www.wavedidwhat.com"><img src="assets/banner.png" alt="I bring products to life. Wave, product engineer and technical lead." width="100%"></a>
 
-<p align="center">
-  <a href="mailto:wavedidwhat@gmail.com"><img alt="Email" src="https://img.shields.io/badge/hire-email-D14836?style=flat-square&logo=gmail&logoColor=white"></a>
-  <a href="https://www.linkedin.com/in/tolu-the-engineer/"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-tolu--the--engineer-0077B5?style=flat-square&logo=linkedin&logoColor=white"></a>
-  <a href="https://medium.com/@whatisupwave"><img alt="Medium" src="https://img.shields.io/badge/Medium-writing-12100E?style=flat-square&logo=medium&logoColor=white"></a>
-  <a href="https://x.com/wavedidwhat"><img alt="X" src="https://img.shields.io/badge/X-@wavedidwhat-1DA1F2?style=flat-square&logo=x&logoColor=white"></a>
-</p>
+I'm Wave, a **product engineer and technical lead** in Lagos. I take a product from the first conversation to production: data model, API, web and mobile, the servers it runs on, and the 2am part after launch.
 
----
+AI can write the code. I work out what's worth building, make the hard calls, and stick around when it breaks.
 
-I build the parts of a product that agencies usually need three people for: the API, the
-data model, the infrastructure it runs on, and the docs the client actually reads. Backend
-and AI-heavy, comfortable enough in Figma and on a sales call to take a brief straight
-through to a running deploy.
+**[See the work](https://www.wavedidwhat.com)** · **[See the design](https://www.behance.net/enochomosebi)** · **[Book a call](https://cal.com/enoch-omosebi)** · **[Email me](mailto:wavedidwhat@gmail.com)**
 
-A lot of that work is **payments and commerce integration** — Stripe, Paystack, Paddle,
-Shopify, and whichever PSP the client is already locked into. Webhooks, reconciliation and
-the retry paths that only show up in production.
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Enochthedev/Enochthedev/output/leapfrog-dark.svg">
+  <img src="https://raw.githubusercontent.com/Enochthedev/Enochthedev/output/leapfrog-light.svg" alt="Two frogs playing leapfrog across my last year of contributions" width="100%">
+</picture>
 
-## ● Services running
+## What I'm building
 
-Status is real, checked by hand — not a badge that turns green on its own.
+| Product | What it is and what I do | Stack | My part |
+| --- | --- | --- | --- |
+| **[Haulrr](https://www.wavedidwhat.com/work/haulrr)**<br><sub>In build</sub> | Take a photo, say what it is, and your parcel is on its way across Lagos or to the UK and US. I lead the engineering across the whole thing: the sender app, the rider app, the backend and the servers. The screens stay simple because the hard days are already planned for: no signal, a van that breaks down, a box stuck at customs | TypeScript · React Native · Expo · Postgres · Docker | Co-founder, leading engineering |
+| **[Ișę](https://www.wavedidwhat.com/work/ise)**<br><sub>In build</sub> | Everyone “knows a guy”. Ișę goes and meets them first. I'm building a home online for the trust good workers have already earned: a real person checks who they are and where they work, face to face, before they can take a job | NestJS · Drizzle · Postgres · BullMQ · Next.js | Founder, with a small team |
+| **[RelayHelp](https://www.wavedidwhat.com/work/relayhelp)**<br><sub>Pre-launch, waitlist open</sub> | Customer support answered from Slack, Discord or Telegram. Each chat app plugs in through an adapter, so the core depends on none of them. Every delivery is saved alongside the change that caused it, so a failed one can be retried | TypeScript · NestJS · Next.js · Prisma · Postgres · Redis | Product lead engineer |
+| **[Remote Dev Kit](https://www.wavedidwhat.com/work/remote-dev-kit)**<br><sub>[On the VS Code Marketplace](https://marketplace.visualstudio.com/items?itemName=wavestudio.remote-dev-kit)</sub> | Drives Docker on your own server over SSH: builds there, syncs edits into the running container, and gives every project its own HTTPS address | TypeScript · Shell · Docker · Traefik | Product engineer |
+| **[Honeybyte](https://www.wavedidwhat.com/work/honeybyte)**<br><sub>On iPhone and Android</sub> | Short lessons and games about staying safe online. I work on the Django services behind the courses, and their production setup | Python · Django · Postgres · Celery · Redis | Backend engineer, part of a larger team |
 
-| Service | Status | What it is | Stack | Scale |
-|---|---|---|---|---|
-| **[WaveStack](https://github.com/Enochthedev/WaveStack)** · [↗ live](https://lars-sandy.vercel.app) | 🟢 `live` | AI content pipeline — the biggest system here | FastAPI · LangChain · Anthropic · Docker | 53 commits · 15 test suites · 33 Dockerfiles |
-| **[gitsink-api](https://github.com/Enochthedev/gitsink-api)** | ⚪ `source` | Git-backed sync API. My strongest engineering | NestJS · GraphQL · Postgres | 149 commits · 98 test files · 5 CI workflows |
-| **[peeksy](https://github.com/Enochthedev/peeksy)** | ⚪ `source` | Most recent product, a full monorepo | Hono · Next.js · Drizzle | 160 commits |
-| **[remote-dev-kit](https://github.com/Enochthedev/remote-dev-kit)** | ⚪ `source` | Remote dev CLI, with a [VS Code companion](https://github.com/Enochthedev/remote-dev-kit-vscode) and a Homebrew tap | TypeScript · CLI | ships via `brew` |
-| **[errvine](https://github.com/Enochthedev/errvine)** | 🔵 `building` | SLO and error-budget tracking, where an LLM call is just another service call | Go | new · scaffold + CI green |
-| **[is-my-startup-Trash](https://github.com/Enochthedev/is-my-startup-Trash)** · [↗ live](https://is-my-startup-trash.vercel.app) | 🟡 `degraded` | Roasts your startup idea before an investor does | FastAPI · OpenAI | frontend up, old backend host retired |
+## Read the code
 
-<sub>🟢 deployed and serving · 🟡 partially up, known cause · 🔵 in active build · ⚪ source only, runs locally</sub>
+Most of the products above are private. These are open, and every commit in them is mine.
 
-## ⇄ Request path
+| Repo | Why open it | |
+| --- | --- | --- |
+| **[gitsink-api](https://github.com/Enochthedev/gitsink-api)** | **Start here to judge my backend work.** Turns Git repos into a portfolio API: OAuth and webhooks for three Git hosts, queued syncs, REST and GraphQL over one Postgres model, Prometheus metrics | NestJS · 98 test files · 5 CI workflows |
+| **[CourierX](https://github.com/courierX-dev/courierx)** | One email API over six providers, with failover by priority. Rails runs the control plane, Go does the sending | Go · Rails · Next.js · 30 test files |
+| **[nullApt](https://github.com/nullapt/nullapt)** | A package manager for AI skills. Ed25519 signatures prove who built it, and a WASM sandbox limits what it can touch | Go · TypeScript |
+| **[remote-dev-kit](https://github.com/Enochthedev/remote-dev-kit)** + **[extension](https://github.com/Enochthedev/remote-dev-kit-vscode)** | A CLI and a VS Code extension that share one config file, so either can pick up where the other stopped | Shell · TypeScript |
 
-What a client brief actually goes through. I own every box, which is the whole pitch:
+## How I build
 
-```mermaid
-flowchart LR
-    A["brief / Figma"] --> B["API + data model"]
-    B --> C["service<br/>Go · Python · TS"]
-    C --> D["Docker"]
-    D --> E["Kubernetes<br/>Cloud Run"]
-    E --> F["handover docs"]
-    C -.->|"Stripe · Paystack · Shopify"| G["payments"]
-```
+- **Settle the model first.** Who needs it, what states it can be in, and what must never happen. The screens come after.
+- **Let the database say no.** Rules that protect money or people belong where no client can skip them.
+- **Assume the network fails.** Retries, queues and webhooks are part of the feature, not a later ticket.
+- **A backup counts once it's been restored.**
+- **Explain it in plain words.** If the person paying can't follow the decision, I haven't finished making it.
 
-## ⚙ Stack
+**Languages** TypeScript · Python · Go · SQL  
+**Backend** NestJS · Django · FastAPI · Rails · Postgres · Redis · BullMQ · Celery · GraphQL  
+**Web and mobile** Next.js · React Native · Expo  
+**Infrastructure** Docker · Traefik · GitHub Actions · Cloudflare · Linux servers  
+**Payments** Stripe · Paystack · Paddle · Shopify
 
-| | |
-|---|---|
-| **Core** | Go · Python |
-| **Also use** | TypeScript |
-| **Frameworks** | FastAPI · NestJS |
-| **Infra** | Docker · Kubernetes · Cloud Run |
-| **Payments & commerce** | Stripe · Paystack · Paddle · Shopify · PSP integrations generally |
-| **Also comfortable with** | Figma/UI design · client documentation · pre-sales |
+## Work with me
 
-<p>
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=go,py,ts,fastapi,nestjs,docker,kubernetes,gcp&theme=dark">
-    <img alt="Go, Python, TypeScript, FastAPI, NestJS, Docker, Kubernetes, Google Cloud" src="https://skillicons.dev/icons?i=go,py,ts,fastapi,nestjs,docker,kubernetes,gcp&theme=light">
-  </picture>
-</p>
+Bring me in to **lead a product build**, **own a backend**, or **finish and steady something already started**. Open to full-time roles, contract work and collaborations. I'm on Lagos time, which overlaps the UK and EU working day.
 
-## ▸ Open the hood
-
-<details>
-<summary><b>WaveStack</b> — what's actually in it</summary>
-
-<br>
-
-An AI content pipeline built as real services rather than one app: FastAPI at the edge,
-LangChain and Anthropic doing the generation, queues between the slow parts, and a Go
-analytics service alongside. Containerised throughout, with Kubernetes manifests under
-`infra/k8s/base` kept as kustomize bases.
-
-**Worth looking at:** the service split, and the fact it has tests — 15 suites, which is
-more than most side projects can say.
-
-</details>
-
-<details>
-<summary><b>gitsink-api</b> — the one to read if you're technical</summary>
-
-<br>
-
-NestJS and GraphQL over Postgres. 98 test files against 149 commits and five CI workflows,
-which is the ratio I'd want from someone I was hiring. If you want to judge how I write
-backend code under review conditions, read this one rather than the flashier products.
-
-</details>
-
-## ⇄ Interfaces
-
-**Open to:** agency subcontracts · backend and AI builds · payment and commerce integrations · systems someone else started and needs finished
-
-| | |
-|---|---|
-| Email | [wavedidwhat@gmail.com](mailto:wavedidwhat@gmail.com) |
-| LinkedIn | [tolu-the-engineer](https://www.linkedin.com/in/tolu-the-engineer/) |
-| Writing | [medium.com/@whatisupwave](https://medium.com/@whatisupwave) |
-| Elsewhere | [X](https://x.com/wavedidwhat) · [YouTube](https://www.youtube.com/@whatsupwave) · [Discord](https://discord.gg/V79u4V3cwG) |
-
-<sub><code>uptime: since 2021 · 153 repos · WAT, overlapping UK/EU hours</code></sub>
+**[Book a call](https://cal.com/enoch-omosebi)** · [wavedidwhat@gmail.com](mailto:wavedidwhat@gmail.com) · [Behance](https://www.behance.net/enochomosebi) · [LinkedIn](https://www.linkedin.com/in/tolu-the-engineer/) · [X](https://x.com/wavedidwhat) · [YouTube](https://www.youtube.com/@wavedidwhat) · [Medium](https://medium.com/@whatisupwave)
